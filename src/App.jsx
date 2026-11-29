@@ -30,6 +30,13 @@ import remarkGfm from 'remark-gfm'
 // themselves, so the site never shows an empty column.
 const research = [
   {
+    date: "2026-11-29",
+    ticker: "MSFT",
+    title: "Booked, but Not Yet Earned",
+    href: "/research/microsoft-booked-not-yet-earned-2026",
+    desc: "Microsoft’s commercial backlog rose 73% to $677 billion, while new orders fell 12%. The backlog is already-sold demand, not proof that new demand is still speeding up.",
+  },
+  {
     date: "2026-11-21",
     ticker: "ANT",
     title: "A $104 Billion Loss, Mostly on Paper",
