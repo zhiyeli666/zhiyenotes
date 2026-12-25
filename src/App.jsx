@@ -30,6 +30,13 @@ import remarkGfm from 'remark-gfm'
 // themselves, so the site never shows an empty column.
 const research = [
   {
+    date: "2026-12-25",
+    ticker: "CRWV",
+    title: "The Landlord Without a Cash Cow",
+    href: "/research/coreweave-landlord-without-a-cash-cow-2026",
+    desc: "CoreWeave’s revenue more than doubled to $3.66 billion with $132.5 billion in signed orders, yet it lost $709 million. Interest payments ate more than four times its operating profit.",
+  },
+  {
     date: "2026-11-29",
     ticker: "MSFT",
     title: "Booked, but Not Yet Earned",
